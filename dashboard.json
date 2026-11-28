@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T15:38:41.949645+00:00",
+  "updated_at_utc": "2026-11-28T22:46:52.356898+00:00",
   "latest": null,
   "metrics": {},
   "alerts": [
@@ -9,34 +9,6 @@
   "drift": {},
   "forecasts": [],
   "observations": [
-    {
-      "target_time_utc": "2026-11-20T15:00:00.000Z",
-      "actual": 250.0
-    },
-    {
-      "target_time_utc": "2026-11-20T16:00:00.000Z",
-      "actual": 250.43
-    },
-    {
-      "target_time_utc": "2026-11-20T17:00:00.000Z",
-      "actual": 248.09
-    },
-    {
-      "target_time_utc": "2026-11-20T18:00:00.000Z",
-      "actual": 242.45
-    },
-    {
-      "target_time_utc": "2026-11-20T19:00:00.000Z",
-      "actual": 229.93
-    },
-    {
-      "target_time_utc": "2026-11-20T20:00:00.000Z",
-      "actual": 208.23
-    },
-    {
-      "target_time_utc": "2026-11-20T21:00:00.000Z",
-      "actual": 201.42
-    },
     {
       "target_time_utc": "2026-11-20T22:00:00.000Z",
       "actual": 190.7
@@ -680,16 +652,44 @@
     {
       "target_time_utc": "2026-11-28T14:00:00.000Z",
       "actual": 195.76
+    },
+    {
+      "target_time_utc": "2026-11-28T15:00:00.000Z",
+      "actual": 209.68
+    },
+    {
+      "target_time_utc": "2026-11-28T16:00:00.000Z",
+      "actual": 225.96
+    },
+    {
+      "target_time_utc": "2026-11-28T17:00:00.000Z",
+      "actual": 214.48
+    },
+    {
+      "target_time_utc": "2026-11-28T18:00:00.000Z",
+      "actual": 194.89
+    },
+    {
+      "target_time_utc": "2026-11-28T19:00:00.000Z",
+      "actual": 181.32
+    },
+    {
+      "target_time_utc": "2026-11-28T20:00:00.000Z",
+      "actual": 176.23
+    },
+    {
+      "target_time_utc": "2026-11-28T21:00:00.000Z",
+      "actual": 173.62
     }
   ],
   "comparison": [],
   "input_missing": {
     "price_eur_mwh": 0,
-    "load_mwh": 32,
-    "residual_load_mwh": 32,
-    "solar_mwh": 32,
-    "wind_onshore_mwh": 32,
-    "wind_offshore_mwh": 32
+    "load_mwh": 25,
+    "residual_load_mwh": 25,
+    "solar_mwh": 25,
+    "wind_onshore_mwh": 25,
+    "wind_offshore_mwh": 25
   },
   "model_versions": [],
   "forecast_readiness": {
