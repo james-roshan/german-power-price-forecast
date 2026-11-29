@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T22:46:52.356898+00:00",
+  "updated_at_utc": "2026-11-29T15:39:35.367448+00:00",
   "latest": null,
   "metrics": {},
   "alerts": [
@@ -9,74 +9,6 @@
   "drift": {},
   "forecasts": [],
   "observations": [
-    {
-      "target_time_utc": "2026-11-20T22:00:00.000Z",
-      "actual": 190.7
-    },
-    {
-      "target_time_utc": "2026-11-21T23:00:00.000Z",
-      "actual": 193.7
-    },
-    {
-      "target_time_utc": "2026-11-22T00:00:00.000Z",
-      "actual": 190.03
-    },
-    {
-      "target_time_utc": "2026-11-22T01:00:00.000Z",
-      "actual": 187.87
-    },
-    {
-      "target_time_utc": "2026-11-22T02:00:00.000Z",
-      "actual": 186.32
-    },
-    {
-      "target_time_utc": "2026-11-22T03:00:00.000Z",
-      "actual": 187.88
-    },
-    {
-      "target_time_utc": "2026-11-22T04:00:00.000Z",
-      "actual": 190.86
-    },
-    {
-      "target_time_utc": "2026-11-22T05:00:00.000Z",
-      "actual": 194.92
-    },
-    {
-      "target_time_utc": "2026-11-22T06:00:00.000Z",
-      "actual": 195.98
-    },
-    {
-      "target_time_utc": "2026-11-22T07:00:00.000Z",
-      "actual": 194.39
-    },
-    {
-      "target_time_utc": "2026-11-22T08:00:00.000Z",
-      "actual": 199.34
-    },
-    {
-      "target_time_utc": "2026-11-22T09:00:00.000Z",
-      "actual": 197.8
-    },
-    {
-      "target_time_utc": "2026-11-22T10:00:00.000Z",
-      "actual": 200.51
-    },
-    {
-      "target_time_utc": "2026-11-22T11:00:00.000Z",
-      "actual": 201.6
-    },
-    {
-      "target_time_utc": "2026-11-22T12:00:00.000Z",
-      "actual": 200.36
-    },
-    {
-      "target_time_utc": "2026-11-22T13:00:00.000Z",
-      "actual": 209.29
-    },
-    {
-      "target_time_utc": "2026-11-22T14:00:00.000Z",
-      "actual": 227.31
-    },
     {
       "target_time_utc": "2026-11-22T15:00:00.000Z",
       "actual": 231.26
@@ -680,20 +612,88 @@
     {
       "target_time_utc": "2026-11-28T21:00:00.000Z",
       "actual": 173.62
+    },
+    {
+      "target_time_utc": "2026-11-28T22:00:00.000Z",
+      "actual": 145.99
+    },
+    {
+      "target_time_utc": "2026-11-28T23:00:00.000Z",
+      "actual": 164.62
+    },
+    {
+      "target_time_utc": "2026-11-29T00:00:00.000Z",
+      "actual": 157.01
+    },
+    {
+      "target_time_utc": "2026-11-29T01:00:00.000Z",
+      "actual": 156.84
+    },
+    {
+      "target_time_utc": "2026-11-29T02:00:00.000Z",
+      "actual": 159.81
+    },
+    {
+      "target_time_utc": "2026-11-29T03:00:00.000Z",
+      "actual": 156.63
+    },
+    {
+      "target_time_utc": "2026-11-29T04:00:00.000Z",
+      "actual": 140.53
+    },
+    {
+      "target_time_utc": "2026-11-29T05:00:00.000Z",
+      "actual": 130.33
+    },
+    {
+      "target_time_utc": "2026-11-29T06:00:00.000Z",
+      "actual": 169.18
+    },
+    {
+      "target_time_utc": "2026-11-29T07:00:00.000Z",
+      "actual": 180.7
+    },
+    {
+      "target_time_utc": "2026-11-29T08:00:00.000Z",
+      "actual": 181.55
+    },
+    {
+      "target_time_utc": "2026-11-29T09:00:00.000Z",
+      "actual": 177.85
+    },
+    {
+      "target_time_utc": "2026-11-29T10:00:00.000Z",
+      "actual": 176.43
+    },
+    {
+      "target_time_utc": "2026-11-29T11:00:00.000Z",
+      "actual": 184.73
+    },
+    {
+      "target_time_utc": "2026-11-29T12:00:00.000Z",
+      "actual": 192.05
+    },
+    {
+      "target_time_utc": "2026-11-29T13:00:00.000Z",
+      "actual": 199.86
+    },
+    {
+      "target_time_utc": "2026-11-29T14:00:00.000Z",
+      "actual": 207.22
     }
   ],
   "comparison": [],
   "input_missing": {
     "price_eur_mwh": 0,
-    "load_mwh": 25,
-    "residual_load_mwh": 25,
-    "solar_mwh": 25,
-    "wind_onshore_mwh": 25,
-    "wind_offshore_mwh": 25
+    "load_mwh": 8,
+    "residual_load_mwh": 8,
+    "solar_mwh": 8,
+    "wind_onshore_mwh": 8,
+    "wind_offshore_mwh": 8
   },
   "model_versions": [],
   "forecast_readiness": {
-    "delivery_day": "2026-11-29",
+    "delivery_day": "2026-11-30",
     "inputs_complete": false,
     "reason": "Missing required live features: ['price_roll168_mean']"
   },
