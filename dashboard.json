@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T18:40:21.414521+00:00",
+  "updated_at_utc": "2026-12-09T02:34:18.317870+00:00",
   "latest": null,
   "metrics": {},
   "alerts": [
@@ -8,38 +8,6 @@
   "drift": {},
   "forecasts": [],
   "observations": [
-    {
-      "target_time_utc": "2026-12-01T18:00:00.000Z",
-      "actual": 234.05
-    },
-    {
-      "target_time_utc": "2026-12-01T19:00:00.000Z",
-      "actual": 206.69
-    },
-    {
-      "target_time_utc": "2026-12-01T20:00:00.000Z",
-      "actual": 195.58
-    },
-    {
-      "target_time_utc": "2026-12-01T21:00:00.000Z",
-      "actual": 200.0
-    },
-    {
-      "target_time_utc": "2026-12-01T22:00:00.000Z",
-      "actual": 189.21
-    },
-    {
-      "target_time_utc": "2026-12-01T23:00:00.000Z",
-      "actual": 187.03
-    },
-    {
-      "target_time_utc": "2026-12-02T00:00:00.000Z",
-      "actual": 183.88
-    },
-    {
-      "target_time_utc": "2026-12-02T01:00:00.000Z",
-      "actual": 179.24
-    },
     {
       "target_time_utc": "2026-12-02T02:00:00.000Z",
       "actual": 171.8
@@ -679,20 +647,52 @@
     {
       "target_time_utc": "2026-12-08T17:00:00.000Z",
       "actual": 353.76
+    },
+    {
+      "target_time_utc": "2026-12-08T18:00:00.000Z",
+      "actual": 335.04
+    },
+    {
+      "target_time_utc": "2026-12-08T19:00:00.000Z",
+      "actual": 304.77
+    },
+    {
+      "target_time_utc": "2026-12-08T20:00:00.000Z",
+      "actual": 255.07
+    },
+    {
+      "target_time_utc": "2026-12-08T21:00:00.000Z",
+      "actual": 224.43
+    },
+    {
+      "target_time_utc": "2026-12-08T22:00:00.000Z",
+      "actual": 207.55
+    },
+    {
+      "target_time_utc": "2026-12-08T23:00:00.000Z",
+      "actual": 206.7
+    },
+    {
+      "target_time_utc": "2026-12-09T00:00:00.000Z",
+      "actual": 190.95
+    },
+    {
+      "target_time_utc": "2026-12-09T01:00:00.000Z",
+      "actual": 175.71
     }
   ],
   "comparison": [],
   "input_missing": {
     "price_eur_mwh": 96,
-    "load_mwh": 125,
-    "residual_load_mwh": 125,
-    "solar_mwh": 125,
-    "wind_onshore_mwh": 125,
-    "wind_offshore_mwh": 125
+    "load_mwh": 118,
+    "residual_load_mwh": 118,
+    "solar_mwh": 117,
+    "wind_onshore_mwh": 117,
+    "wind_offshore_mwh": 117
   },
   "model_versions": [],
   "forecast_readiness": {
-    "delivery_day": "2026-12-09",
+    "delivery_day": "2026-12-10",
     "inputs_complete": true,
     "expected_hours": 24
   },
