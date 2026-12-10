@@ -1,49 +1,627 @@
 {
-  "updated_at_utc": "2026-12-09T21:14:01.820622+00:00",
-  "latest": null,
+  "updated_at_utc": "2026-12-10T06:49:52.766747+00:00",
+  "latest": {
+    "mode": "live",
+    "delivery_day": "2026-12-11",
+    "issued_at_utc": "2026-12-10 06:49:52.705088+00:00",
+    "cutoff_utc": "2026-12-10 10:00:00+00:00",
+    "status": "issued",
+    "run_id": "capture_20261210T064948Z_f51041dd",
+    "unit": "EUR/MWh",
+    "horizon": "next Berlin delivery day; hourly; 23/24/25 intervals",
+    "feature_sha256": "8fb2f23d93fd4e993ad8a6f8ccf82ddaa3b0b812c12bf0fae6b604e1c8304422",
+    "input_sha256": {
+      "market": "eba84086c7b3b500489c0df069aac2062ac5ea735ee192ca08fd562c62427fb6",
+      "weather": "f486026539d990d6949c93531f10c7ae9dc168349484e257902eeb1e200bdda5"
+    },
+    "prediction_file": "predictions_2026-12-11.parquet",
+    "prediction_sha256": "fa7f6024b4c471343b9328f44f2071e77c01e2a7818af86109fc74b68c1e5bab",
+    "capture_directory": "capture_20261210T064948Z_f51041dd",
+    "model_state": {
+      "fit_day": "2026-12-11",
+      "model_file": "model_20261210T064948Z_789510d6.joblib",
+      "config_hash": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "model_sha256": "3bde290a2d4fd44414a68296950d6cbf988971c32647c3f66ac69296b3c9c7cd",
+      "train_start": "2024-12-10 23:00:00+00:00",
+      "train_end": "2026-12-10 22:00:00+00:00",
+      "n_train": 17257
+    },
+    "configuration": {
+      "selected_name": "Selected LightGBM daily",
+      "columns": [
+        "hour",
+        "dow",
+        "month",
+        "is_weekend",
+        "is_holiday",
+        "hour_sin",
+        "hour_cos",
+        "doy_sin",
+        "doy_cos",
+        "price_eur_mwh_lag48h",
+        "price_eur_mwh_lag72h",
+        "price_eur_mwh_lag168h",
+        "price_eur_mwh_lag336h",
+        "load_mwh_lag48h",
+        "load_mwh_lag72h",
+        "load_mwh_lag168h",
+        "load_mwh_lag336h",
+        "residual_load_mwh_lag48h",
+        "residual_load_mwh_lag72h",
+        "residual_load_mwh_lag168h",
+        "residual_load_mwh_lag336h",
+        "solar_mwh_lag48h",
+        "solar_mwh_lag72h",
+        "solar_mwh_lag168h",
+        "solar_mwh_lag336h",
+        "wind_onshore_mwh_lag48h",
+        "wind_onshore_mwh_lag72h",
+        "wind_onshore_mwh_lag168h",
+        "wind_onshore_mwh_lag336h",
+        "wind_offshore_mwh_lag48h",
+        "wind_offshore_mwh_lag72h",
+        "wind_offshore_mwh_lag168h",
+        "wind_offshore_mwh_lag336h",
+        "price_roll24_mean",
+        "price_roll24_std",
+        "price_roll168_mean",
+        "north_sea_coast__temperature_2m",
+        "north_sea_coast__wind_speed_100m",
+        "north_sea_coast__shortwave_radiation",
+        "north_sea_coast__cloud_cover",
+        "brandenburg__temperature_2m",
+        "brandenburg__wind_speed_100m",
+        "brandenburg__shortwave_radiation",
+        "brandenburg__cloud_cover",
+        "ruhr__temperature_2m",
+        "ruhr__wind_speed_100m",
+        "ruhr__shortwave_radiation",
+        "ruhr__cloud_cover",
+        "bavaria__temperature_2m",
+        "bavaria__wind_speed_100m",
+        "bavaria__shortwave_radiation",
+        "bavaria__cloud_cover",
+        "baden_wuerttemberg__temperature_2m",
+        "baden_wuerttemberg__wind_speed_100m",
+        "baden_wuerttemberg__shortwave_radiation",
+        "baden_wuerttemberg__cloud_cover",
+        "price_eur_mwh_lag24h"
+      ],
+      "window_days": 730,
+      "retrain_days": 1,
+      "best_params": {
+        "n_estimators": 250,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 40,
+        "reg_lambda": 1.0,
+        "objective": "regression_l1",
+        "random_state": 42,
+        "n_jobs": 2,
+        "verbosity": -1
+      }
+    },
+    "weather_policy": "Forecast values use API previous_day2 semantics (valid time minus 48 hours). Exact publication timestamps are not supplied; this assumes publication lag is shorter than the remaining pre-auction buffer. This is a conservative fixed-lead experiment, not the latest D-1 run."
+  },
   "metrics": {},
   "alerts": [
-    "No fresh successful forecast (>36 hours)"
+    "Feature mean shift exceeds 3 historical standard deviations; investigate seasonality"
   ],
-  "drift": {},
-  "forecasts": [],
+  "drift": {
+    "hour": {
+      "standardized_mean_shift": 0.0,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "dow": {
+      "standardized_mean_shift": 0.5101840901639307,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "month": {
+      "standardized_mean_shift": 1.756876820274025,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "is_weekend": {
+      "standardized_mean_shift": 0.6369346621819925,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "is_holiday": {
+      "standardized_mean_shift": null,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "hour_sin": {
+      "standardized_mean_shift": 4.576255068713045e-18,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "hour_cos": {
+      "standardized_mean_shift": 5.147481063532869e-19,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "doy_sin": {
+      "standardized_mean_shift": 2.267065715797149,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "doy_cos": {
+      "standardized_mean_shift": 1.7436295151545602,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_eur_mwh_lag48h": {
+      "standardized_mean_shift": 0.5168152681125628,
+      "reference_n": 696,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_eur_mwh_lag72h": {
+      "standardized_mean_shift": 0.05805359721178038,
+      "reference_n": 696,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_eur_mwh_lag168h": {
+      "standardized_mean_shift": 3.5934120599541526,
+      "reference_n": 696,
+      "current_n": 24,
+      "flag": true
+    },
+    "price_eur_mwh_lag336h": {
+      "standardized_mean_shift": 0.8835986524938736,
+      "reference_n": 696,
+      "current_n": 24,
+      "flag": false
+    },
+    "load_mwh_lag48h": {
+      "standardized_mean_shift": 0.7750935838889884,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "load_mwh_lag72h": {
+      "standardized_mean_shift": 0.7651043219721994,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "load_mwh_lag168h": {
+      "standardized_mean_shift": 0.670225737737077,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "load_mwh_lag336h": {
+      "standardized_mean_shift": 1.0455515866029963,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "residual_load_mwh_lag48h": {
+      "standardized_mean_shift": 0.18880763409253473,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "residual_load_mwh_lag72h": {
+      "standardized_mean_shift": 0.500596227729058,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "residual_load_mwh_lag168h": {
+      "standardized_mean_shift": 1.7305287391316733,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "residual_load_mwh_lag336h": {
+      "standardized_mean_shift": 1.0746096133586633,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "solar_mwh_lag48h": {
+      "standardized_mean_shift": 0.4570461037075123,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "solar_mwh_lag72h": {
+      "standardized_mean_shift": 0.3150866699393907,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "solar_mwh_lag168h": {
+      "standardized_mean_shift": 0.34002417882501546,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "solar_mwh_lag336h": {
+      "standardized_mean_shift": 0.26911883840773665,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_onshore_mwh_lag48h": {
+      "standardized_mean_shift": 0.9849202162954628,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_onshore_mwh_lag72h": {
+      "standardized_mean_shift": 0.11817529943403945,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_onshore_mwh_lag168h": {
+      "standardized_mean_shift": 1.2674507137168294,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_onshore_mwh_lag336h": {
+      "standardized_mean_shift": 0.5658732235513547,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_offshore_mwh_lag48h": {
+      "standardized_mean_shift": 0.7283369845330676,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_offshore_mwh_lag72h": {
+      "standardized_mean_shift": 0.07762642537479071,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_offshore_mwh_lag168h": {
+      "standardized_mean_shift": 1.481032960207779,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "wind_offshore_mwh_lag336h": {
+      "standardized_mean_shift": 0.4630493726599149,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_roll24_mean": {
+      "standardized_mean_shift": 0.21439824864562543,
+      "reference_n": 673,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_roll24_std": {
+      "standardized_mean_shift": 0.1311101819848477,
+      "reference_n": 673,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_roll168_mean": {
+      "standardized_mean_shift": 2.717354190728755,
+      "reference_n": 529,
+      "current_n": 24,
+      "flag": false
+    },
+    "north_sea_coast__temperature_2m": {
+      "standardized_mean_shift": 0.5012213481780643,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "north_sea_coast__wind_speed_100m": {
+      "standardized_mean_shift": 1.496881186680434,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "north_sea_coast__shortwave_radiation": {
+      "standardized_mean_shift": 0.058881892208299286,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "north_sea_coast__cloud_cover": {
+      "standardized_mean_shift": 1.2869174758619846,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "brandenburg__temperature_2m": {
+      "standardized_mean_shift": 0.06573098613420265,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "brandenburg__wind_speed_100m": {
+      "standardized_mean_shift": 1.2682222302844455,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "brandenburg__shortwave_radiation": {
+      "standardized_mean_shift": 0.3345500687524296,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "brandenburg__cloud_cover": {
+      "standardized_mean_shift": 0.6575404029405301,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "ruhr__temperature_2m": {
+      "standardized_mean_shift": 0.10115189265668204,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "ruhr__wind_speed_100m": {
+      "standardized_mean_shift": 1.0194499796249799,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "ruhr__shortwave_radiation": {
+      "standardized_mean_shift": 0.07966875734738989,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "ruhr__cloud_cover": {
+      "standardized_mean_shift": 0.07849354894509926,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "bavaria__temperature_2m": {
+      "standardized_mean_shift": 0.018074904970917644,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "bavaria__wind_speed_100m": {
+      "standardized_mean_shift": 1.408298559303469,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "bavaria__shortwave_radiation": {
+      "standardized_mean_shift": 0.058301733955781934,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "bavaria__cloud_cover": {
+      "standardized_mean_shift": 0.25970918228265427,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "baden_wuerttemberg__temperature_2m": {
+      "standardized_mean_shift": 0.03830984344353558,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "baden_wuerttemberg__wind_speed_100m": {
+      "standardized_mean_shift": 1.1648583914750075,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "baden_wuerttemberg__shortwave_radiation": {
+      "standardized_mean_shift": 0.08271302263600179,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "baden_wuerttemberg__cloud_cover": {
+      "standardized_mean_shift": 0.05745548928034391,
+      "reference_n": 720,
+      "current_n": 24,
+      "flag": false
+    },
+    "price_eur_mwh_lag24h": {
+      "standardized_mean_shift": 0.6433364462264328,
+      "reference_n": 696,
+      "current_n": 24,
+      "flag": false
+    }
+  },
+  "forecasts": [
+    {
+      "target_time_utc": "2026-12-10T23:00:00.000Z",
+      "prediction": 155.1628379341,
+      "weekly_baseline": 296.01,
+      "previous_day_baseline": 180.04,
+      "horizon_hours": 16.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T00:00:00.000Z",
+      "prediction": 147.0355677226,
+      "weekly_baseline": 281.6,
+      "previous_day_baseline": 166.87,
+      "horizon_hours": 17.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T01:00:00.000Z",
+      "prediction": 141.7576145588,
+      "weekly_baseline": 277.82,
+      "previous_day_baseline": 159.91,
+      "horizon_hours": 18.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T02:00:00.000Z",
+      "prediction": 135.7057658446,
+      "weekly_baseline": 269.59,
+      "previous_day_baseline": 148.83,
+      "horizon_hours": 19.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T03:00:00.000Z",
+      "prediction": 130.6504523735,
+      "weekly_baseline": 272.97,
+      "previous_day_baseline": 145.44,
+      "horizon_hours": 20.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T04:00:00.000Z",
+      "prediction": 135.8124542634,
+      "weekly_baseline": 289.46,
+      "previous_day_baseline": 154.9,
+      "horizon_hours": 21.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T05:00:00.000Z",
+      "prediction": 162.5024039164,
+      "weekly_baseline": 401.04,
+      "previous_day_baseline": 171.35,
+      "horizon_hours": 22.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T06:00:00.000Z",
+      "prediction": 174.6887269186,
+      "weekly_baseline": 582.05,
+      "previous_day_baseline": 199.3,
+      "horizon_hours": 23.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T07:00:00.000Z",
+      "prediction": 199.5918155384,
+      "weekly_baseline": 668.18,
+      "previous_day_baseline": 217.67,
+      "horizon_hours": 24.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T08:00:00.000Z",
+      "prediction": 209.0585469636,
+      "weekly_baseline": 679.0,
+      "previous_day_baseline": 221.88,
+      "horizon_hours": 25.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T09:00:00.000Z",
+      "prediction": 201.1405728056,
+      "weekly_baseline": 671.83,
+      "previous_day_baseline": 210.29,
+      "horizon_hours": 26.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T10:00:00.000Z",
+      "prediction": 186.4198295119,
+      "weekly_baseline": 600.0,
+      "previous_day_baseline": 201.19,
+      "horizon_hours": 27.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T11:00:00.000Z",
+      "prediction": 184.0737211062,
+      "weekly_baseline": 555.53,
+      "previous_day_baseline": 186.79,
+      "horizon_hours": 28.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T12:00:00.000Z",
+      "prediction": 177.8257673717,
+      "weekly_baseline": 589.93,
+      "previous_day_baseline": 179.14,
+      "horizon_hours": 29.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T13:00:00.000Z",
+      "prediction": 178.3694968223,
+      "weekly_baseline": 627.92,
+      "previous_day_baseline": 176.45,
+      "horizon_hours": 30.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T14:00:00.000Z",
+      "prediction": 180.2875827911,
+      "weekly_baseline": 702.33,
+      "previous_day_baseline": 179.77,
+      "horizon_hours": 31.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T15:00:00.000Z",
+      "prediction": 186.6171547988,
+      "weekly_baseline": 723.0,
+      "previous_day_baseline": 188.54,
+      "horizon_hours": 32.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T16:00:00.000Z",
+      "prediction": 189.26470857,
+      "weekly_baseline": 689.47,
+      "previous_day_baseline": 198.38,
+      "horizon_hours": 33.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T17:00:00.000Z",
+      "prediction": 208.6573775638,
+      "weekly_baseline": 660.13,
+      "previous_day_baseline": 195.39,
+      "horizon_hours": 34.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T18:00:00.000Z",
+      "prediction": 208.8567295663,
+      "weekly_baseline": 591.39,
+      "previous_day_baseline": 190.14,
+      "horizon_hours": 35.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T19:00:00.000Z",
+      "prediction": 198.5234130386,
+      "weekly_baseline": 438.3,
+      "previous_day_baseline": 175.79,
+      "horizon_hours": 36.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T20:00:00.000Z",
+      "prediction": 202.6806583783,
+      "weekly_baseline": 340.33,
+      "previous_day_baseline": 171.83,
+      "horizon_hours": 37.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T21:00:00.000Z",
+      "prediction": 200.9854721584,
+      "weekly_baseline": 305.68,
+      "previous_day_baseline": 170.94,
+      "horizon_hours": 38.1699177233
+    },
+    {
+      "target_time_utc": "2026-12-11T22:00:00.000Z",
+      "prediction": 180.0255572612,
+      "weekly_baseline": 270.06,
+      "previous_day_baseline": 155.92,
+      "horizon_hours": 39.1699177233
+    }
+  ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-02T21:00:00.000Z",
-      "actual": 259.0
-    },
-    {
-      "target_time_utc": "2026-12-02T22:00:00.000Z",
-      "actual": 233.72
-    },
-    {
-      "target_time_utc": "2026-12-02T23:00:00.000Z",
-      "actual": 240.21
-    },
-    {
-      "target_time_utc": "2026-12-03T00:00:00.000Z",
-      "actual": 234.39
-    },
-    {
-      "target_time_utc": "2026-12-03T01:00:00.000Z",
-      "actual": 232.58
-    },
-    {
-      "target_time_utc": "2026-12-03T02:00:00.000Z",
-      "actual": 226.81
-    },
-    {
-      "target_time_utc": "2026-12-03T03:00:00.000Z",
-      "actual": 234.0
-    },
-    {
-      "target_time_utc": "2026-12-03T04:00:00.000Z",
-      "actual": 260.35
-    },
-    {
-      "target_time_utc": "2026-12-03T05:00:00.000Z",
-      "actual": 320.17
-    },
     {
       "target_time_utc": "2026-12-03T06:00:00.000Z",
       "actual": 600.02
@@ -679,20 +1257,58 @@
     {
       "target_time_utc": "2026-12-09T20:00:00.000Z",
       "actual": 183.2
+    },
+    {
+      "target_time_utc": "2026-12-09T21:00:00.000Z",
+      "actual": 180.51
+    },
+    {
+      "target_time_utc": "2026-12-09T22:00:00.000Z",
+      "actual": 166.3
+    },
+    {
+      "target_time_utc": "2026-12-09T23:00:00.000Z",
+      "actual": 180.04
+    },
+    {
+      "target_time_utc": "2026-12-10T00:00:00.000Z",
+      "actual": 166.87
+    },
+    {
+      "target_time_utc": "2026-12-10T01:00:00.000Z",
+      "actual": 159.91
+    },
+    {
+      "target_time_utc": "2026-12-10T02:00:00.000Z",
+      "actual": 148.83
+    },
+    {
+      "target_time_utc": "2026-12-10T03:00:00.000Z",
+      "actual": 145.44
+    },
+    {
+      "target_time_utc": "2026-12-10T04:00:00.000Z",
+      "actual": 154.9
+    },
+    {
+      "target_time_utc": "2026-12-10T05:00:00.000Z",
+      "actual": 171.35
     }
   ],
   "comparison": [],
   "input_missing": {
     "price_eur_mwh": 72,
-    "load_mwh": 99,
-    "residual_load_mwh": 99,
-    "solar_mwh": 99,
-    "wind_onshore_mwh": 99,
-    "wind_offshore_mwh": 99
+    "load_mwh": 89,
+    "residual_load_mwh": 89,
+    "solar_mwh": 89,
+    "wind_onshore_mwh": 89,
+    "wind_offshore_mwh": 89
   },
-  "model_versions": [],
+  "model_versions": [
+    "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
+  ],
   "forecast_readiness": {
-    "delivery_day": "2026-12-10",
+    "delivery_day": "2026-12-11",
     "inputs_complete": true,
     "expected_hours": 24
   },
