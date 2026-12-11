@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T08:31:58.365510+00:00",
+  "updated_at_utc": "2026-12-11T23:40:13.863516+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-12",
@@ -15,7 +15,7 @@
       "weather": "46a9a55ee195e2ea58e60eec998bfee191ecc42e630a40a708dc7efe15d35f56"
     },
     "prediction_file": "predictions_2026-12-12.parquet",
-    "prediction_sha256": "fd4069bddf3f3cb932cd4ae618b21a448c5e3bef147cd2bac0a1199bb3971922",
+    "prediction_sha256": "42cf2bffd571f8d130b97ec19340ef402c72a2d1b321d9637a414f79f40593a8",
     "capture_directory": "capture_20261211T083153Z_93254db3",
     "model_state": {
       "fit_day": "2026-12-12",
@@ -104,361 +104,18 @@
     "weather_policy": "Forecast values use API previous_day2 semantics (valid time minus 48 hours). Exact publication timestamps are not supplied; this assumes publication lag is shorter than the remaining pre-auction buffer. This is a conservative fixed-lead experiment, not the latest D-1 run."
   },
   "metrics": {
-    "MAE": 12.45018284773333,
-    "RMSE": 13.827117815501909,
-    "bias": 4.8330710078222205,
-    "median_AE": 12.957614558799975,
-    "p95_AE": 21.49200909829999,
-    "within_20_pct": 88.88888888888889,
-    "n_hours": 9,
-    "weekly_baseline_MAE": 222.14555555555555,
-    "previous_day_MAE": 22.766666666666666
+    "MAE": 12.272121920183332,
+    "RMSE": 13.940060424928252,
+    "bias": 1.5030928240916648,
+    "median_AE": 12.495514831400001,
+    "p95_AE": 22.511055881430003,
+    "within_20_pct": 83.33333333333334,
+    "n_hours": 24,
+    "weekly_baseline_MAE": 314.3333333333333,
+    "previous_day_MAE": 23.142916666666668
   },
   "alerts": [],
-  "drift": {
-    "hour": {
-      "standardized_mean_shift": 0.0,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "dow": {
-      "standardized_mean_shift": 1.0638895966873387,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "month": {
-      "standardized_mean_shift": 1.6002483649368158,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "is_weekend": {
-      "standardized_mean_shift": 1.6571603892066562,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "is_holiday": {
-      "standardized_mean_shift": null,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "hour_sin": {
-      "standardized_mean_shift": 1.5254183562376803e-18,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "hour_cos": {
-      "standardized_mean_shift": 5.147481063532869e-19,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "doy_sin": {
-      "standardized_mean_shift": 2.2481506738489787,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "doy_cos": {
-      "standardized_mean_shift": 1.7249526221429843,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_eur_mwh_lag48h": {
-      "standardized_mean_shift": 0.6427432092969846,
-      "reference_n": 696,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_eur_mwh_lag72h": {
-      "standardized_mean_shift": 0.5154373169077981,
-      "reference_n": 696,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_eur_mwh_lag168h": {
-      "standardized_mean_shift": 0.5099138309315198,
-      "reference_n": 696,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_eur_mwh_lag336h": {
-      "standardized_mean_shift": 0.6194352128145972,
-      "reference_n": 696,
-      "current_n": 24,
-      "flag": false
-    },
-    "load_mwh_lag48h": {
-      "standardized_mean_shift": 0.43574580751731185,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "load_mwh_lag72h": {
-      "standardized_mean_shift": 0.7721197392406796,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "load_mwh_lag168h": {
-      "standardized_mean_shift": 0.14968888437923827,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "load_mwh_lag336h": {
-      "standardized_mean_shift": 0.007698509646815915,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "residual_load_mwh_lag48h": {
-      "standardized_mean_shift": 0.8967557931007464,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "residual_load_mwh_lag72h": {
-      "standardized_mean_shift": 0.19422839709412207,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "residual_load_mwh_lag168h": {
-      "standardized_mean_shift": 1.2809343254371381,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "residual_load_mwh_lag336h": {
-      "standardized_mean_shift": 0.6802563847116847,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "solar_mwh_lag48h": {
-      "standardized_mean_shift": 0.40574101112182487,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "solar_mwh_lag72h": {
-      "standardized_mean_shift": 0.4536231421922774,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "solar_mwh_lag168h": {
-      "standardized_mean_shift": 0.23174033895461243,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "solar_mwh_lag336h": {
-      "standardized_mean_shift": 0.10740853549477015,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_onshore_mwh_lag48h": {
-      "standardized_mean_shift": 1.706189227252107,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_onshore_mwh_lag72h": {
-      "standardized_mean_shift": 0.9853357994904719,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_onshore_mwh_lag168h": {
-      "standardized_mean_shift": 1.4032152987397195,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_onshore_mwh_lag336h": {
-      "standardized_mean_shift": 0.66195687749665,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_offshore_mwh_lag48h": {
-      "standardized_mean_shift": 0.6685303390180743,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_offshore_mwh_lag72h": {
-      "standardized_mean_shift": 0.7317957764201029,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_offshore_mwh_lag168h": {
-      "standardized_mean_shift": 1.698523183152658,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "wind_offshore_mwh_lag336h": {
-      "standardized_mean_shift": 1.20507916309621,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_roll24_mean": {
-      "standardized_mean_shift": 0.7879076367861432,
-      "reference_n": 673,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_roll24_std": {
-      "standardized_mean_shift": 0.7476279829012996,
-      "reference_n": 673,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_roll168_mean": {
-      "standardized_mean_shift": 1.6533215161430541,
-      "reference_n": 529,
-      "current_n": 24,
-      "flag": false
-    },
-    "north_sea_coast__temperature_2m": {
-      "standardized_mean_shift": 0.0840499745866851,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "north_sea_coast__wind_speed_100m": {
-      "standardized_mean_shift": 0.3366416385320826,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "north_sea_coast__shortwave_radiation": {
-      "standardized_mean_shift": 0.13954359495370044,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "north_sea_coast__cloud_cover": {
-      "standardized_mean_shift": 0.4262360752576352,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "brandenburg__temperature_2m": {
-      "standardized_mean_shift": 0.32726565670295416,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "brandenburg__wind_speed_100m": {
-      "standardized_mean_shift": 0.4928492867968675,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "brandenburg__shortwave_radiation": {
-      "standardized_mean_shift": 0.15864152868875078,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "brandenburg__cloud_cover": {
-      "standardized_mean_shift": 0.5153501493461806,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "ruhr__temperature_2m": {
-      "standardized_mean_shift": 0.4031796969279686,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "ruhr__wind_speed_100m": {
-      "standardized_mean_shift": 0.3674015735054338,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "ruhr__shortwave_radiation": {
-      "standardized_mean_shift": 0.19297261386329387,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "ruhr__cloud_cover": {
-      "standardized_mean_shift": 0.13771675619423837,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "bavaria__temperature_2m": {
-      "standardized_mean_shift": 0.16582652842236817,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "bavaria__wind_speed_100m": {
-      "standardized_mean_shift": 1.311354470034582,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "bavaria__shortwave_radiation": {
-      "standardized_mean_shift": 0.17226970836131672,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "bavaria__cloud_cover": {
-      "standardized_mean_shift": 0.2950363362399244,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "baden_wuerttemberg__temperature_2m": {
-      "standardized_mean_shift": 0.15921992602587107,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "baden_wuerttemberg__wind_speed_100m": {
-      "standardized_mean_shift": 0.7095776245130863,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "baden_wuerttemberg__shortwave_radiation": {
-      "standardized_mean_shift": 0.16017192578168898,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "baden_wuerttemberg__cloud_cover": {
-      "standardized_mean_shift": 0.09193462584016569,
-      "reference_n": 720,
-      "current_n": 24,
-      "flag": false
-    },
-    "price_eur_mwh_lag24h": {
-      "standardized_mean_shift": 0.683415577949182,
-      "reference_n": 696,
-      "current_n": 24,
-      "flag": false
-    }
-  },
+  "drift": {},
   "forecasts": [
     {
       "target_time_utc": "2026-12-11T23:00:00.000Z",
@@ -630,66 +287,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-04T08:00:00.000Z",
-      "actual": 679.0
-    },
-    {
-      "target_time_utc": "2026-12-04T09:00:00.000Z",
-      "actual": 671.83
-    },
-    {
-      "target_time_utc": "2026-12-04T10:00:00.000Z",
-      "actual": 600.0
-    },
-    {
-      "target_time_utc": "2026-12-04T11:00:00.000Z",
-      "actual": 555.53
-    },
-    {
-      "target_time_utc": "2026-12-04T12:00:00.000Z",
-      "actual": 589.93
-    },
-    {
-      "target_time_utc": "2026-12-04T13:00:00.000Z",
-      "actual": 627.92
-    },
-    {
-      "target_time_utc": "2026-12-04T14:00:00.000Z",
-      "actual": 702.33
-    },
-    {
-      "target_time_utc": "2026-12-04T15:00:00.000Z",
-      "actual": 723.0
-    },
-    {
-      "target_time_utc": "2026-12-04T16:00:00.000Z",
-      "actual": 689.47
-    },
-    {
-      "target_time_utc": "2026-12-04T17:00:00.000Z",
-      "actual": 660.13
-    },
-    {
-      "target_time_utc": "2026-12-04T18:00:00.000Z",
-      "actual": 591.39
-    },
-    {
-      "target_time_utc": "2026-12-04T19:00:00.000Z",
-      "actual": 438.3
-    },
-    {
-      "target_time_utc": "2026-12-04T20:00:00.000Z",
-      "actual": 340.33
-    },
-    {
-      "target_time_utc": "2026-12-04T21:00:00.000Z",
-      "actual": 305.68
-    },
-    {
-      "target_time_utc": "2026-12-04T22:00:00.000Z",
-      "actual": 270.06
-    },
     {
       "target_time_utc": "2026-12-04T23:00:00.000Z",
       "actual": 250.01
@@ -1301,6 +898,66 @@
     {
       "target_time_utc": "2026-12-11T07:00:00.000Z",
       "actual": 211.89
+    },
+    {
+      "target_time_utc": "2026-12-11T08:00:00.000Z",
+      "actual": 203.25
+    },
+    {
+      "target_time_utc": "2026-12-11T09:00:00.000Z",
+      "actual": 186.78
+    },
+    {
+      "target_time_utc": "2026-12-11T10:00:00.000Z",
+      "actual": 164.16
+    },
+    {
+      "target_time_utc": "2026-12-11T11:00:00.000Z",
+      "actual": 161.7
+    },
+    {
+      "target_time_utc": "2026-12-11T12:00:00.000Z",
+      "actual": 158.83
+    },
+    {
+      "target_time_utc": "2026-12-11T13:00:00.000Z",
+      "actual": 174.64
+    },
+    {
+      "target_time_utc": "2026-12-11T14:00:00.000Z",
+      "actual": 188.4
+    },
+    {
+      "target_time_utc": "2026-12-11T15:00:00.000Z",
+      "actual": 199.31
+    },
+    {
+      "target_time_utc": "2026-12-11T16:00:00.000Z",
+      "actual": 211.8
+    },
+    {
+      "target_time_utc": "2026-12-11T17:00:00.000Z",
+      "actual": 214.08
+    },
+    {
+      "target_time_utc": "2026-12-11T18:00:00.000Z",
+      "actual": 212.76
+    },
+    {
+      "target_time_utc": "2026-12-11T19:00:00.000Z",
+      "actual": 209.04
+    },
+    {
+      "target_time_utc": "2026-12-11T20:00:00.000Z",
+      "actual": 206.53
+    },
+    {
+      "target_time_utc": "2026-12-11T21:00:00.000Z",
+      "actual": 210.6
+    },
+    {
+      "target_time_utc": "2026-12-11T22:00:00.000Z",
+      "actual": 198.33
     }
   ],
   "comparison": [
@@ -1429,21 +1086,231 @@
       "absolute_error": 12.2981844616,
       "rolling_7d_mae": null,
       "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T08:00:00.000Z",
+      "prediction": 209.0585469636,
+      "weekly_baseline": 679.0,
+      "previous_day_baseline": 221.88,
+      "horizon_hours": 25.1699177233,
+      "actual": 203.25,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 5.8085469636,
+      "absolute_error": 5.8085469636,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T09:00:00.000Z",
+      "prediction": 201.1405728056,
+      "weekly_baseline": 671.83,
+      "previous_day_baseline": 210.29,
+      "horizon_hours": 26.1699177233,
+      "actual": 186.78,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 14.3605728056,
+      "absolute_error": 14.3605728056,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T10:00:00.000Z",
+      "prediction": 186.4198295119,
+      "weekly_baseline": 600.0,
+      "previous_day_baseline": 201.19,
+      "horizon_hours": 27.1699177233,
+      "actual": 164.16,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 22.2598295119,
+      "absolute_error": 22.2598295119,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T11:00:00.000Z",
+      "prediction": 184.0737211062,
+      "weekly_baseline": 555.53,
+      "previous_day_baseline": 186.79,
+      "horizon_hours": 28.1699177233,
+      "actual": 161.7,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 22.3737211062,
+      "absolute_error": 22.3737211062,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T12:00:00.000Z",
+      "prediction": 177.8257673717,
+      "weekly_baseline": 589.93,
+      "previous_day_baseline": 179.14,
+      "horizon_hours": 29.1699177233,
+      "actual": 158.83,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 18.9957673717,
+      "absolute_error": 18.9957673717,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T13:00:00.000Z",
+      "prediction": 178.3694968223,
+      "weekly_baseline": 627.92,
+      "previous_day_baseline": 176.45,
+      "horizon_hours": 30.1699177233,
+      "actual": 174.64,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": 3.7294968223,
+      "absolute_error": 3.7294968223,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T14:00:00.000Z",
+      "prediction": 180.2875827911,
+      "weekly_baseline": 702.33,
+      "previous_day_baseline": 179.77,
+      "horizon_hours": 31.1699177233,
+      "actual": 188.4,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -8.1124172089,
+      "absolute_error": 8.1124172089,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T15:00:00.000Z",
+      "prediction": 186.6171547988,
+      "weekly_baseline": 723.0,
+      "previous_day_baseline": 188.54,
+      "horizon_hours": 32.1699177233,
+      "actual": 199.31,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -12.6928452012,
+      "absolute_error": 12.6928452012,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T16:00:00.000Z",
+      "prediction": 189.26470857,
+      "weekly_baseline": 689.47,
+      "previous_day_baseline": 198.38,
+      "horizon_hours": 33.1699177233,
+      "actual": 211.8,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -22.53529143,
+      "absolute_error": 22.53529143,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T17:00:00.000Z",
+      "prediction": 208.6573775638,
+      "weekly_baseline": 660.13,
+      "previous_day_baseline": 195.39,
+      "horizon_hours": 34.1699177233,
+      "actual": 214.08,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -5.4226224362,
+      "absolute_error": 5.4226224362,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T18:00:00.000Z",
+      "prediction": 208.8567295663,
+      "weekly_baseline": 591.39,
+      "previous_day_baseline": 190.14,
+      "horizon_hours": 35.1699177233,
+      "actual": 212.76,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -3.9032704337,
+      "absolute_error": 3.9032704337,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T19:00:00.000Z",
+      "prediction": 198.5234130386,
+      "weekly_baseline": 438.3,
+      "previous_day_baseline": 175.79,
+      "horizon_hours": 36.1699177233,
+      "actual": 209.04,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -10.5165869614,
+      "absolute_error": 10.5165869614,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T20:00:00.000Z",
+      "prediction": 202.6806583783,
+      "weekly_baseline": 340.33,
+      "previous_day_baseline": 171.83,
+      "horizon_hours": 37.1699177233,
+      "actual": 206.53,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -3.8493416217,
+      "absolute_error": 3.8493416217,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T21:00:00.000Z",
+      "prediction": 200.9854721584,
+      "weekly_baseline": 305.68,
+      "previous_day_baseline": 170.94,
+      "horizon_hours": 38.1699177233,
+      "actual": 210.6,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -9.6145278416,
+      "absolute_error": 9.6145278416,
+      "rolling_7d_mae": null,
+      "rolling_30d_mae": null
+    },
+    {
+      "target_time_utc": "2026-12-11T22:00:00.000Z",
+      "prediction": 180.0255572612,
+      "weekly_baseline": 270.06,
+      "previous_day_baseline": 155.92,
+      "horizon_hours": 39.1699177233,
+      "actual": 198.33,
+      "issued_at_utc": "2026-12-10T06:49:52.705088+00:00",
+      "model_version": "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d",
+      "error": -18.3044427388,
+      "absolute_error": 18.3044427388,
+      "rolling_7d_mae": 12.2721219202,
+      "rolling_30d_mae": 12.2721219202
     }
   ],
   "input_missing": {
-    "price_eur_mwh": 48,
-    "load_mwh": 68,
-    "residual_load_mwh": 68,
-    "solar_mwh": 68,
-    "wind_onshore_mwh": 68,
-    "wind_offshore_mwh": 68
+    "price_eur_mwh": 24,
+    "load_mwh": 48,
+    "residual_load_mwh": 48,
+    "solar_mwh": 48,
+    "wind_onshore_mwh": 48,
+    "wind_offshore_mwh": 48
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
   ],
   "forecast_readiness": {
-    "delivery_day": "2026-12-12",
+    "delivery_day": "2026-12-13",
     "inputs_complete": true,
     "expected_hours": 24
   },
