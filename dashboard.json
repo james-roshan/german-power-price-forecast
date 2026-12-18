@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T12:55:31.089519+00:00",
+  "updated_at_utc": "2026-12-18T21:08:38.243658+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -289,42 +289,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-11T12:00:00.000Z",
-      "actual": 158.83
-    },
-    {
-      "target_time_utc": "2026-12-11T13:00:00.000Z",
-      "actual": 174.64
-    },
-    {
-      "target_time_utc": "2026-12-11T14:00:00.000Z",
-      "actual": 188.4
-    },
-    {
-      "target_time_utc": "2026-12-11T15:00:00.000Z",
-      "actual": 199.31
-    },
-    {
-      "target_time_utc": "2026-12-11T16:00:00.000Z",
-      "actual": 211.8
-    },
-    {
-      "target_time_utc": "2026-12-11T17:00:00.000Z",
-      "actual": 214.08
-    },
-    {
-      "target_time_utc": "2026-12-11T18:00:00.000Z",
-      "actual": 212.76
-    },
-    {
-      "target_time_utc": "2026-12-11T19:00:00.000Z",
-      "actual": 209.04
-    },
-    {
-      "target_time_utc": "2026-12-11T20:00:00.000Z",
-      "actual": 206.53
-    },
     {
       "target_time_utc": "2026-12-11T21:00:00.000Z",
       "actual": 210.6
@@ -960,6 +924,42 @@
     {
       "target_time_utc": "2026-12-18T11:00:00.000Z",
       "actual": 166.61
+    },
+    {
+      "target_time_utc": "2026-12-18T12:00:00.000Z",
+      "actual": 164.11
+    },
+    {
+      "target_time_utc": "2026-12-18T13:00:00.000Z",
+      "actual": 170.78
+    },
+    {
+      "target_time_utc": "2026-12-18T14:00:00.000Z",
+      "actual": 181.14
+    },
+    {
+      "target_time_utc": "2026-12-18T15:00:00.000Z",
+      "actual": 184.72
+    },
+    {
+      "target_time_utc": "2026-12-18T16:00:00.000Z",
+      "actual": 181.98
+    },
+    {
+      "target_time_utc": "2026-12-18T17:00:00.000Z",
+      "actual": 183.32
+    },
+    {
+      "target_time_utc": "2026-12-18T18:00:00.000Z",
+      "actual": 173.74
+    },
+    {
+      "target_time_utc": "2026-12-18T19:00:00.000Z",
+      "actual": 164.71
+    },
+    {
+      "target_time_utc": "2026-12-18T20:00:00.000Z",
+      "actual": 159.19
     }
   ],
   "comparison": [
@@ -2982,11 +2982,11 @@
   ],
   "input_missing": {
     "price_eur_mwh": 48,
-    "load_mwh": 59,
-    "residual_load_mwh": 59,
-    "solar_mwh": 59,
-    "wind_onshore_mwh": 59,
-    "wind_offshore_mwh": 59
+    "load_mwh": 51,
+    "residual_load_mwh": 51,
+    "solar_mwh": 51,
+    "wind_onshore_mwh": 51,
+    "wind_offshore_mwh": 51
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
