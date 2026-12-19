@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:23:38.490098+00:00",
+  "updated_at_utc": "2026-12-19T20:15:01.682203+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -2982,12 +2982,12 @@
     }
   ],
   "input_missing": {
-    "price_eur_mwh": 48,
-    "load_mwh": 36,
-    "residual_load_mwh": 36,
-    "solar_mwh": 36,
-    "wind_onshore_mwh": 36,
-    "wind_offshore_mwh": 36
+    "price_eur_mwh": 24,
+    "load_mwh": 28,
+    "residual_load_mwh": 28,
+    "solar_mwh": 28,
+    "wind_onshore_mwh": 28,
+    "wind_offshore_mwh": 28
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
