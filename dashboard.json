@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T21:56:26.151384+00:00",
+  "updated_at_utc": "2026-12-23T13:57:49.342284+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -290,70 +290,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-14T21:00:00.000Z",
-      "actual": 166.59
-    },
-    {
-      "target_time_utc": "2026-12-14T22:00:00.000Z",
-      "actual": 151.91
-    },
-    {
-      "target_time_utc": "2026-12-14T23:00:00.000Z",
-      "actual": 129.36
-    },
-    {
-      "target_time_utc": "2026-12-15T00:00:00.000Z",
-      "actual": 131.54
-    },
-    {
-      "target_time_utc": "2026-12-15T01:00:00.000Z",
-      "actual": 130.49
-    },
-    {
-      "target_time_utc": "2026-12-15T02:00:00.000Z",
-      "actual": 131.3
-    },
-    {
-      "target_time_utc": "2026-12-15T03:00:00.000Z",
-      "actual": 130.71
-    },
-    {
-      "target_time_utc": "2026-12-15T04:00:00.000Z",
-      "actual": 138.49
-    },
-    {
-      "target_time_utc": "2026-12-15T05:00:00.000Z",
-      "actual": 150.46
-    },
-    {
-      "target_time_utc": "2026-12-15T06:00:00.000Z",
-      "actual": 170.66
-    },
-    {
-      "target_time_utc": "2026-12-15T07:00:00.000Z",
-      "actual": 190.31
-    },
-    {
-      "target_time_utc": "2026-12-15T08:00:00.000Z",
-      "actual": 188.86
-    },
-    {
-      "target_time_utc": "2026-12-15T09:00:00.000Z",
-      "actual": 177.55
-    },
-    {
-      "target_time_utc": "2026-12-15T10:00:00.000Z",
-      "actual": 169.7
-    },
-    {
-      "target_time_utc": "2026-12-15T11:00:00.000Z",
-      "actual": 164.33
-    },
-    {
-      "target_time_utc": "2026-12-15T12:00:00.000Z",
-      "actual": 169.74
-    },
     {
       "target_time_utc": "2026-12-15T13:00:00.000Z",
       "actual": 176.63
@@ -961,6 +897,70 @@
     {
       "target_time_utc": "2026-12-22T20:00:00.000Z",
       "actual": 187.82
+    },
+    {
+      "target_time_utc": "2026-12-22T21:00:00.000Z",
+      "actual": 179.8
+    },
+    {
+      "target_time_utc": "2026-12-22T22:00:00.000Z",
+      "actual": 162.64
+    },
+    {
+      "target_time_utc": "2026-12-22T23:00:00.000Z",
+      "actual": 183.7
+    },
+    {
+      "target_time_utc": "2026-12-23T00:00:00.000Z",
+      "actual": 172.25
+    },
+    {
+      "target_time_utc": "2026-12-23T01:00:00.000Z",
+      "actual": 165.79
+    },
+    {
+      "target_time_utc": "2026-12-23T02:00:00.000Z",
+      "actual": 153.31
+    },
+    {
+      "target_time_utc": "2026-12-23T03:00:00.000Z",
+      "actual": 148.82
+    },
+    {
+      "target_time_utc": "2026-12-23T04:00:00.000Z",
+      "actual": 150.31
+    },
+    {
+      "target_time_utc": "2026-12-23T05:00:00.000Z",
+      "actual": 169.79
+    },
+    {
+      "target_time_utc": "2026-12-23T06:00:00.000Z",
+      "actual": 182.3
+    },
+    {
+      "target_time_utc": "2026-12-23T07:00:00.000Z",
+      "actual": 182.16
+    },
+    {
+      "target_time_utc": "2026-12-23T08:00:00.000Z",
+      "actual": 182.09
+    },
+    {
+      "target_time_utc": "2026-12-23T09:00:00.000Z",
+      "actual": 173.73
+    },
+    {
+      "target_time_utc": "2026-12-23T10:00:00.000Z",
+      "actual": 161.04
+    },
+    {
+      "target_time_utc": "2026-12-23T11:00:00.000Z",
+      "actual": 150.68
+    },
+    {
+      "target_time_utc": "2026-12-23T12:00:00.000Z",
+      "actual": 139.2
     }
   ],
   "comparison": [
@@ -2982,18 +2982,18 @@
     }
   ],
   "input_missing": {
-    "price_eur_mwh": 96,
-    "load_mwh": 122,
-    "residual_load_mwh": 122,
-    "solar_mwh": 122,
-    "wind_onshore_mwh": 122,
-    "wind_offshore_mwh": 122
+    "price_eur_mwh": 72,
+    "load_mwh": 106,
+    "residual_load_mwh": 106,
+    "solar_mwh": 106,
+    "wind_onshore_mwh": 106,
+    "wind_offshore_mwh": 106
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
   ],
   "forecast_readiness": {
-    "delivery_day": "2026-12-23",
+    "delivery_day": "2026-12-24",
     "inputs_complete": false,
     "reason": "Missing required live features: ['price_roll168_mean']"
   },
