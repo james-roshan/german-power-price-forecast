@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T14:00:13.776993+00:00",
+  "updated_at_utc": "2026-12-24T21:58:31.387648+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -289,34 +289,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-17T14:00:00.000Z",
-      "actual": 206.89
-    },
-    {
-      "target_time_utc": "2026-12-17T15:00:00.000Z",
-      "actual": 215.03
-    },
-    {
-      "target_time_utc": "2026-12-17T16:00:00.000Z",
-      "actual": 224.02
-    },
-    {
-      "target_time_utc": "2026-12-17T17:00:00.000Z",
-      "actual": 218.94
-    },
-    {
-      "target_time_utc": "2026-12-17T18:00:00.000Z",
-      "actual": 210.42
-    },
-    {
-      "target_time_utc": "2026-12-17T19:00:00.000Z",
-      "actual": 196.95
-    },
-    {
-      "target_time_utc": "2026-12-17T20:00:00.000Z",
-      "actual": 187.21
-    },
     {
       "target_time_utc": "2026-12-17T21:00:00.000Z",
       "actual": 175.71
@@ -960,6 +932,34 @@
     {
       "target_time_utc": "2026-12-24T13:00:00.000Z",
       "actual": 112.51
+    },
+    {
+      "target_time_utc": "2026-12-24T14:00:00.000Z",
+      "actual": 130.67
+    },
+    {
+      "target_time_utc": "2026-12-24T15:00:00.000Z",
+      "actual": 140.5
+    },
+    {
+      "target_time_utc": "2026-12-24T16:00:00.000Z",
+      "actual": 144.29
+    },
+    {
+      "target_time_utc": "2026-12-24T17:00:00.000Z",
+      "actual": 140.24
+    },
+    {
+      "target_time_utc": "2026-12-24T18:00:00.000Z",
+      "actual": 137.61
+    },
+    {
+      "target_time_utc": "2026-12-24T19:00:00.000Z",
+      "actual": 139.17
+    },
+    {
+      "target_time_utc": "2026-12-24T20:00:00.000Z",
+      "actual": 137.0
     }
   ],
   "comparison": [
@@ -2982,11 +2982,11 @@
   ],
   "input_missing": {
     "price_eur_mwh": 48,
-    "load_mwh": 82,
-    "residual_load_mwh": 82,
-    "solar_mwh": 82,
-    "wind_onshore_mwh": 82,
-    "wind_offshore_mwh": 82
+    "load_mwh": 74,
+    "residual_load_mwh": 74,
+    "solar_mwh": 74,
+    "wind_onshore_mwh": 74,
+    "wind_offshore_mwh": 74
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
