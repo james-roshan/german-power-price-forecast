@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T13:29:32.056150+00:00",
+  "updated_at_utc": "2026-12-27T21:26:41.495299+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -290,38 +290,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-20T13:00:00.000Z",
-      "actual": 194.82
-    },
-    {
-      "target_time_utc": "2026-12-20T14:00:00.000Z",
-      "actual": 209.05
-    },
-    {
-      "target_time_utc": "2026-12-20T15:00:00.000Z",
-      "actual": 223.41
-    },
-    {
-      "target_time_utc": "2026-12-20T16:00:00.000Z",
-      "actual": 223.04
-    },
-    {
-      "target_time_utc": "2026-12-20T17:00:00.000Z",
-      "actual": 217.62
-    },
-    {
-      "target_time_utc": "2026-12-20T18:00:00.000Z",
-      "actual": 213.76
-    },
-    {
-      "target_time_utc": "2026-12-20T19:00:00.000Z",
-      "actual": 209.06
-    },
-    {
-      "target_time_utc": "2026-12-20T20:00:00.000Z",
-      "actual": 197.82
-    },
     {
       "target_time_utc": "2026-12-20T21:00:00.000Z",
       "actual": 185.56
@@ -961,6 +929,38 @@
     {
       "target_time_utc": "2026-12-27T12:00:00.000Z",
       "actual": 41.24
+    },
+    {
+      "target_time_utc": "2026-12-27T13:00:00.000Z",
+      "actual": 66.38
+    },
+    {
+      "target_time_utc": "2026-12-27T14:00:00.000Z",
+      "actual": 86.05
+    },
+    {
+      "target_time_utc": "2026-12-27T15:00:00.000Z",
+      "actual": 87.68
+    },
+    {
+      "target_time_utc": "2026-12-27T16:00:00.000Z",
+      "actual": 85.76
+    },
+    {
+      "target_time_utc": "2026-12-27T17:00:00.000Z",
+      "actual": 80.87
+    },
+    {
+      "target_time_utc": "2026-12-27T18:00:00.000Z",
+      "actual": 76.32
+    },
+    {
+      "target_time_utc": "2026-12-27T19:00:00.000Z",
+      "actual": 48.0
+    },
+    {
+      "target_time_utc": "2026-12-27T20:00:00.000Z",
+      "actual": 31.71
     }
   ],
   "comparison": [
@@ -2983,11 +2983,11 @@
   ],
   "input_missing": {
     "price_eur_mwh": 0,
-    "load_mwh": 11,
+    "load_mwh": 6,
     "residual_load_mwh": 48,
     "solar_mwh": 48,
-    "wind_onshore_mwh": 10,
-    "wind_offshore_mwh": 11
+    "wind_onshore_mwh": 5,
+    "wind_offshore_mwh": 5
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
