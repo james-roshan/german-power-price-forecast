@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T20:50:41.113760+00:00",
+  "updated_at_utc": "2026-12-27T13:29:32.056150+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -290,74 +290,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-19T20:00:00.000Z",
-      "actual": 154.13
-    },
-    {
-      "target_time_utc": "2026-12-19T21:00:00.000Z",
-      "actual": 153.71
-    },
-    {
-      "target_time_utc": "2026-12-19T22:00:00.000Z",
-      "actual": 142.59
-    },
-    {
-      "target_time_utc": "2026-12-19T23:00:00.000Z",
-      "actual": 156.67
-    },
-    {
-      "target_time_utc": "2026-12-20T00:00:00.000Z",
-      "actual": 152.98
-    },
-    {
-      "target_time_utc": "2026-12-20T01:00:00.000Z",
-      "actual": 154.77
-    },
-    {
-      "target_time_utc": "2026-12-20T02:00:00.000Z",
-      "actual": 155.13
-    },
-    {
-      "target_time_utc": "2026-12-20T03:00:00.000Z",
-      "actual": 154.09
-    },
-    {
-      "target_time_utc": "2026-12-20T04:00:00.000Z",
-      "actual": 154.5
-    },
-    {
-      "target_time_utc": "2026-12-20T05:00:00.000Z",
-      "actual": 157.73
-    },
-    {
-      "target_time_utc": "2026-12-20T06:00:00.000Z",
-      "actual": 164.34
-    },
-    {
-      "target_time_utc": "2026-12-20T07:00:00.000Z",
-      "actual": 171.99
-    },
-    {
-      "target_time_utc": "2026-12-20T08:00:00.000Z",
-      "actual": 175.02
-    },
-    {
-      "target_time_utc": "2026-12-20T09:00:00.000Z",
-      "actual": 177.21
-    },
-    {
-      "target_time_utc": "2026-12-20T10:00:00.000Z",
-      "actual": 179.58
-    },
-    {
-      "target_time_utc": "2026-12-20T11:00:00.000Z",
-      "actual": 183.09
-    },
-    {
-      "target_time_utc": "2026-12-20T12:00:00.000Z",
-      "actual": 186.65
-    },
     {
       "target_time_utc": "2026-12-20T13:00:00.000Z",
       "actual": 194.82
@@ -961,6 +893,74 @@
     {
       "target_time_utc": "2026-12-26T19:00:00.000Z",
       "actual": 60.11
+    },
+    {
+      "target_time_utc": "2026-12-26T20:00:00.000Z",
+      "actual": 41.21
+    },
+    {
+      "target_time_utc": "2026-12-26T21:00:00.000Z",
+      "actual": 25.5
+    },
+    {
+      "target_time_utc": "2026-12-26T22:00:00.000Z",
+      "actual": 9.6
+    },
+    {
+      "target_time_utc": "2026-12-26T23:00:00.000Z",
+      "actual": 6.01
+    },
+    {
+      "target_time_utc": "2026-12-27T00:00:00.000Z",
+      "actual": 6.01
+    },
+    {
+      "target_time_utc": "2026-12-27T01:00:00.000Z",
+      "actual": 4.8
+    },
+    {
+      "target_time_utc": "2026-12-27T02:00:00.000Z",
+      "actual": 2.61
+    },
+    {
+      "target_time_utc": "2026-12-27T03:00:00.000Z",
+      "actual": 2.25
+    },
+    {
+      "target_time_utc": "2026-12-27T04:00:00.000Z",
+      "actual": 3.07
+    },
+    {
+      "target_time_utc": "2026-12-27T05:00:00.000Z",
+      "actual": 3.23
+    },
+    {
+      "target_time_utc": "2026-12-27T06:00:00.000Z",
+      "actual": 6.77
+    },
+    {
+      "target_time_utc": "2026-12-27T07:00:00.000Z",
+      "actual": 21.73
+    },
+    {
+      "target_time_utc": "2026-12-27T08:00:00.000Z",
+      "actual": 35.47
+    },
+    {
+      "target_time_utc": "2026-12-27T09:00:00.000Z",
+      "actual": 33.33
+    },
+    {
+      "target_time_utc": "2026-12-27T10:00:00.000Z",
+      "actual": 34.43
+    },
+    {
+      "target_time_utc": "2026-12-27T11:00:00.000Z",
+      "actual": 37.97
+    },
+    {
+      "target_time_utc": "2026-12-27T12:00:00.000Z",
+      "actual": 41.24
     }
   ],
   "comparison": [
@@ -2983,17 +2983,17 @@
   ],
   "input_missing": {
     "price_eur_mwh": 0,
-    "load_mwh": 27,
-    "residual_load_mwh": 72,
-    "solar_mwh": 72,
-    "wind_onshore_mwh": 27,
-    "wind_offshore_mwh": 27
+    "load_mwh": 11,
+    "residual_load_mwh": 48,
+    "solar_mwh": 48,
+    "wind_onshore_mwh": 10,
+    "wind_offshore_mwh": 11
   },
   "model_versions": [
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
   ],
   "forecast_readiness": {
-    "delivery_day": "2026-12-27",
+    "delivery_day": "2026-12-28",
     "inputs_complete": false,
     "reason": "Missing required live features: ['residual_load_mwh_lag48h', 'solar_mwh_lag48h']"
   },
