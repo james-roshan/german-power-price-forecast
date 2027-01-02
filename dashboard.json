@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T22:42:49.677486+00:00",
+  "updated_at_utc": "2027-01-02T13:51:12.865583+00:00",
   "latest": {
     "mode": "live",
     "delivery_day": "2026-12-17",
@@ -116,7 +116,7 @@
   },
   "alerts": [
     "No fresh successful forecast (>36 hours)",
-    "Forecast inputs incomplete: Missing required live features: ['load_mwh_lag48h', 'residual_load_mwh_lag48h', 'residual_load_mwh_lag72h', 'solar_mwh_lag48h', 'solar_mwh_lag72h', 'wind_onshore_mwh_lag48h', 'wind_onshore_mwh_lag72h', 'wind_offshore_mwh_lag48h', 'wind_offshore_mwh_lag72h']"
+    "Forecast inputs incomplete: Missing required live features: ['load_mwh_lag48h', 'load_mwh_lag72h', 'residual_load_mwh_lag48h', 'residual_load_mwh_lag72h', 'residual_load_mwh_lag168h', 'solar_mwh_lag48h', 'solar_mwh_lag72h', 'solar_mwh_lag168h', 'wind_onshore_mwh_lag48h', 'wind_onshore_mwh_lag72h', 'wind_onshore_mwh_lag168h', 'wind_offshore_mwh_lag48h', 'wind_offshore_mwh_lag72h', 'wind_offshore_mwh_lag168h', 'price_eur_mwh_lag24h']"
   ],
   "drift": {},
   "forecasts": [
@@ -290,10 +290,6 @@
     }
   ],
   "observations": [
-    {
-      "target_time_utc": "2026-12-25T22:00:00.000Z",
-      "actual": 136.26
-    },
     {
       "target_time_utc": "2026-12-25T23:00:00.000Z",
       "actual": 109.76
@@ -961,6 +957,10 @@
     {
       "target_time_utc": "2027-01-01T21:00:00.000Z",
       "actual": 94.04
+    },
+    {
+      "target_time_utc": "2027-01-01T22:00:00.000Z",
+      "actual": 85.04
     }
   ],
   "comparison": [
@@ -2993,9 +2993,9 @@
     "70161d5b2ae99ffd2a008432d2d00035a689e94f65c923837d36760ce9ba876d"
   ],
   "forecast_readiness": {
-    "delivery_day": "2027-01-02",
+    "delivery_day": "2027-01-03",
     "inputs_complete": false,
-    "reason": "Missing required live features: ['load_mwh_lag48h', 'residual_load_mwh_lag48h', 'residual_load_mwh_lag72h', 'solar_mwh_lag48h', 'solar_mwh_lag72h', 'wind_onshore_mwh_lag48h', 'wind_onshore_mwh_lag72h', 'wind_offshore_mwh_lag48h', 'wind_offshore_mwh_lag72h']"
+    "reason": "Missing required live features: ['load_mwh_lag48h', 'load_mwh_lag72h', 'residual_load_mwh_lag48h', 'residual_load_mwh_lag72h', 'residual_load_mwh_lag168h', 'solar_mwh_lag48h', 'solar_mwh_lag72h', 'solar_mwh_lag168h', 'wind_onshore_mwh_lag48h', 'wind_onshore_mwh_lag72h', 'wind_onshore_mwh_lag168h', 'wind_offshore_mwh_lag48h', 'wind_offshore_mwh_lag72h', 'wind_offshore_mwh_lag168h', 'price_eur_mwh_lag24h']"
   },
   "pipeline_status": "alert"
 }
